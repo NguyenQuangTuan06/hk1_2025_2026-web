@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+    <style>
+        .contact-box {
+            width: 500px;
+            border: 2px solid #6699cc;
+            padding: 15px;
+            margin: 0 auto;
+            font-family: Arial, sans-serif;
+        }
+        h2 { margin-top: 0; }
+        fieldset {
+            border: 1px solid #aaa;
+            margin-bottom: 15px;
+            padding: 10px;
+        }
+        legend { font-size: 12px; color: #333; }
+        .form-group { margin-bottom: 10px; }
+        .form-group label { display: inline-block; width: 90px; vertical-align: top; }
+        textarea { width: 300px; height: 100px; }
+    </style>
+</head>
+<body>
+
+<div class="contact-box">
+    <h2>Contact Us</h2>
+    <form action="#" method="post" enctype="multipart/form-data">
+        
+        <fieldset>
+            <legend>Your message:</legend>
+            <div class="form-group">
+                <label>To</label>
+                <input type="text" name="to" value="Example Cafe" readonly>
+            </div>
+            <div class="form-group">
+                <label>Your email</label>
+                <input type="email" name="email">
+            </div>
+            <div class="form-group">
+                <label>Message</label>
+                <textarea name="message"></textarea>
+            </div>
+            <div class="form-group">
+                <label>Attach File</label>
+                <input type="file" name="attachment">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>How you found us:</legend>
+            <div class="form-group">
+                <label style="width: 130px;">How did you hear of us</label>
+                <select name="source">
+                    <option value="google">Google</option>
+                    <option value="facebook">Facebook</option>
+                    <option value="friend">Friend</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label style="width: 80px;">Newsletter</label>
+                <input type="checkbox" name="newsletter" id="news" checked>
+                <label for="news" style="width: auto; font-size: 13px;">Ensure this box is checked if you would like to receive email updates</label>
+            </div>
+        </fieldset>
+
+        <input type="submit" value="Send message">
+    </form>
+</div>
+
+</body>
+</html>

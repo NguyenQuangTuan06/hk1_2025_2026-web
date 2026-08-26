@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Date Form</title>
+    <style>
+        .date-box {
+            width: 250px;
+            border: 2px solid #6699cc;
+            padding: 15px;
+            margin: 0 auto;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+        .field { margin-bottom: 12px; }
+        .field label { display: block; margin-bottom: 4px; }
+        input[type="text"], input[type="tel"], input[type="email"], input[type="date"] {
+            width: 90%;
+            padding: 4px;
+            border: 1px solid #ccc;
+        }
+        input[type="color"] {
+            width: 50px;
+            height: 25px;
+            border: none;
+            cursor: pointer;
+        }
+        .submit-btn {
+            text-align: center;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="date-box">
+    <form action="#" method="post">
+        <div class="field">
+            <label>Name:</label>
+            <input type="text" name="fullname">
+        </div>
+
+        <div class="field">
+            <label>Telephone Number:</label>
+            <input type="tel" name="phone">
+        </div>
+
+        <div class="field">
+            <label>Email:</label>
+            <input type="email" name="email">
+        </div>
+
+        <div class="field">
+            <label>Favorite Color:</label>
+            <input type="color" name="favcolor" value="#0000ff">
+        </div>
+
+        <div class="field">
+            <label>Date of Birth:</label>
+            <input type="date" name="dob" value="2015-07-16">
+        </div>
+
+        <div class="submit-btn">
+            <input type="submit" value="Submit">
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
